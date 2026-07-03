@@ -1,0 +1,10 @@
+﻿{
+  "schemaVersion": 2,
+  "templates": [
+    { "id": "blank", "name": "空白纸张", "description": "清空正文和待办，从头开始", "content": "", "todos": [] },
+    { "id": "daily", "name": "日常记录", "description": "记录今天发生的事和想记住的一刻", "content": "{{date}} · {{weekday}}\n\n今天发生了什么？\n\n想记住的一刻：", "todos": [{ "content": "今天最重要的一件事" }] },
+    { "id": "work", "name": "工作记录", "description": "整理今日完成、问题与明日计划", "content": "今天完成：\n\n遇到的问题：", "todos": [{ "content": "明天继续" }] },
+    { "id": "dev", "name": "项目开发", "description": "记录进展、问题与下一步", "content": "今日进展：\n\nBug / 问题：", "todos": [{ "content": "下一步" }] },
+    { "id": "review", "name": "今日复盘", "description": "回顾亮点、改进和明日重点", "content": "今天做得好的：\n\n今天可以改进的：", "todos": [{ "content": "明天最重要的一件事" }] }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "appName": "今日纸",
+  "autosaveDelayMs": 500,
+  "defaultTemplateId": "daily",
+  "themeMode": "system"
+}

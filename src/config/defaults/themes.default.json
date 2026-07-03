@@ -1,0 +1,4 @@
+{
+  "light": { "background":"#e9e3d7", "surface":"#f4efe5", "paper":"#fffdf7", "text":"#302d28", "textMuted":"#7c756a", "border":"#ddd4c5", "primary":"#4f7667", "danger":"#a85548", "shadow":"rgba(67, 55, 41, .13)" },
+  "dark": { "background":"#1e211f", "surface":"#292c29", "paper":"#30332f", "text":"#f0eadf", "textMuted":"#aaa397", "border":"#474b45", "primary":"#8fb7a5", "danger":"#dc887b", "shadow":"rgba(0, 0, 0, .28)" }
+}
